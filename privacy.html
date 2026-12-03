@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soffic — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #5eead4;
+      --border: #30363d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; }
+    h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Soffic</h1>
+    <p class="meta">
+      <strong>Developer:</strong> CoquiDev &middot;
+      <strong>App ID:</strong> com.soffic.app &middot;
+      <strong>Effective Date:</strong> December 3, 2026
+    </p>
+
+    <p>
+      CoquiDev ("we," "our," or "us") built <strong>Soffic</strong> to help you capture voice
+      and text brain dumps and turn them into calm, actionable tasks. This Privacy Policy
+      explains what data Soffic collects, how it is processed, and how you can delete it.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li>
+        <strong>Anonymous User Identifier:</strong> Soffic does not require you to create an
+        account with an email address or password. On first launch, the app automatically creates
+        an anonymous session identifier (UUID) tied to your device installation so your tasks can
+        be stored securely and separated from other users.
+      </li>
+      <li>
+        <strong>Voice Recordings (Processed Ephemerally):</strong> When you record a voice brain
+        dump, the audio is temporarily stored on your device as a local draft until you submit or
+        discard it. When submitted, the audio is transmitted over HTTPS to our backend solely for
+        one-shot transcription and task extraction. We do <strong>not</strong> permanently store
+        your raw audio recordings on our servers.
+      </li>
+      <li>
+        <strong>User-Generated Content:</strong> The resulting transcripts, titles, summaries,
+        mood tags, tasks, and manual text dumps you create are stored in our database and cached
+        locally on your device for fast loading.
+      </li>
+      <li>
+        <strong>Usage &amp; Subscription Metadata:</strong> We record timestamps of processed
+        voice dumps to enforce the free weekly limit, and we store your Pro subscription status
+        (<code>soffic_pro</code>) tied to your anonymous user identifier. Payment details are
+        handled exclusively by Google Play and are never seen or stored by CoquiDev.
+      </li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>To transcribe your voice recordings and organize them into structured tasks and notes.</li>
+      <li>To save, sync, and display your brain dumps and tasks inside the app.</li>
+      <li>To manage free weekly usage limits and verify active Soffic Pro subscriptions.</li>
+      <li>To prevent abuse and maintain service reliability.</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> sell your personal data, display third-party ads, or share your
+      voice notes or tasks with advertisers.
+    </p>
+
+    <h2>3. Third-Party Service Providers</h2>
+    <p>
+      Soffic relies on trusted infrastructure providers acting strictly as data processors to
+      deliver app functionality:
+    </p>
+    <ul>
+      <li>
+        <strong>Supabase:</strong> Provides anonymous authentication, Postgres database storage
+        with Row Level Security, and serverless Edge Functions.
+      </li>
+      <li>
+        <strong>Google Gemini API:</strong> Processes submitted audio or text in a one-shot
+        request to generate your transcript, summary, mood tag, and action items.
+      </li>
+      <li>
+        <strong>RevenueCat &amp; Google Play Billing:</strong> Processes in-app subscriptions,
+        entitlement verification, and purchase restoration.
+      </li>
+    </ul>
+
+    <h2>4. Data Security &amp; Local Device Behavior</h2>
+    <p>
+      All data transmitted between Soffic and our service providers is encrypted in transit via
+      HTTPS/TLS. Database rows are protected by Row Level Security so your anonymous session can
+      only access its own records.
+    </p>
+    <p>
+      <strong>Important note about anonymous sessions:</strong> Because Soffic does not use
+      email/password accounts and disables Android cloud backup for privacy, uninstalling the app
+      or clearing app storage will permanently disconnect your device from your previous
+      anonymous session and saved brain dumps. Active Soffic Pro subscriptions can still be
+      recovered anytime using <strong>Restore Purchases</strong> via Google Play.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      You can delete individual brain dumps and tasks at any time inside the app. To erase all of
+      your data at once:
+    </p>
+    <ul>
+      <li>
+        <strong>In-App Deletion:</strong> Open <strong>Settings &rarr; Delete All My Data</strong>
+        inside Soffic. This immediately deletes your stored brain dumps, tasks, and usage records
+        from our servers, clears local drafts and caches on your device, and starts a fresh
+        anonymous session.
+      </li>
+      <li>
+        <strong>Email Request:</strong> If you have uninstalled the app or need assistance with a
+        deletion request, email us at
+        <a href="mailto:adperezdev@gmail.com">adperezdev@gmail.com</a>.
+      </li>
+    </ul>
+    <p>
+      Deleting your app data does not automatically cancel an active Google Play subscription. To
+      cancel or manage your subscription, use <strong>Settings &rarr; Manage Subscription</strong>
+      or visit your Google Play Subscriptions page.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Soffic is not directed to children under the age of 13, and we do not knowingly collect
+      personal information from children under 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy as Soffic evolves (for example, if optional cloud
+      accounts are added in the future). Updates will be posted on this page with a revised
+      effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or your data, contact CoquiDev at
+      <a href="mailto:adperezdev@gmail.com">adperezdev@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 CoquiDev. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
